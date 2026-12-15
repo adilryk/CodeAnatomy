@@ -1,0 +1,128 @@
+[
+ {
+  "path": "config/settings.py",
+  "qualified_name": "config.settings",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 10
+ },
+ {
+  "path": "config/settings.py",
+  "qualified_name": "config.settings.get_password",
+  "kind": "function",
+  "start_line": 8,
+  "end_line": 10
+ },
+ {
+  "path": "goapp/main.go",
+  "qualified_name": "goapp",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 13
+ },
+ {
+  "path": "goapp/main.go",
+  "qualified_name": "goapp.main",
+  "kind": "function",
+  "start_line": 10,
+  "end_line": 13
+ },
+ {
+  "path": "goapp/store/store.go",
+  "qualified_name": "goapp.store",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 20
+ },
+ {
+  "path": "goapp/store/store.go",
+  "qualified_name": "goapp.store.Store",
+  "kind": "class",
+  "start_line": 4,
+  "end_line": 6
+ },
+ {
+  "path": "goapp/store/store.go",
+  "qualified_name": "goapp.store.New",
+  "kind": "function",
+  "start_line": 9,
+  "end_line": 11
+ },
+ {
+  "path": "goapp/store/store.go",
+  "qualified_name": "goapp.store.Store.Get",
+  "kind": "method",
+  "start_line": 14,
+  "end_line": 16
+ },
+ {
+  "path": "goapp/store/store.go",
+  "qualified_name": "goapp.store.Store.lookup",
+  "kind": "method",
+  "start_line": 18,
+  "end_line": 20
+ },
+ {
+  "path": "java/com/demo/Greeter.java",
+  "qualified_name": "java.com.demo.Greeter",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 17
+ },
+ {
+  "path": "java/com/demo/Greeter.java",
+  "qualified_name": "java.com.demo.Greeter.Greeter",
+  "kind": "class",
+  "start_line": 6,
+  "end_line": 15
+ },
+ {
+  "path": "java/com/demo/Greeter.java",
+  "qualified_name": "java.com.demo.Greeter.Greeter.greet",
+  "kind": "method",
+  "start_line": 8,
+  "end_line": 10
+ },
+ {
+  "path": "java/com/demo/Greeter.java",
+  "qualified_name": "java.com.demo.Greeter.Greeter.prefix",
+  "kind": "method",
+  "start_line": 12,
+  "end_line": 14
+ },
+ {
+  "path": "java/com/demo/Greeter.java",
+  "qualified_name": "java.com.demo.Greeter.BaseGreeter",
+  "kind": "class",
+  "start_line": 17,
+  "end_line": 17
+ },
+ {
+  "path": "native/math.c",
+  "qualified_name": "native.math",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 6
+ },
+ {
+  "path": "native/math.c",
+  "qualified_name": "native.math.add",
+  "kind": "function",
+  "start_line": 4,
+  "end_line": 4
+ },
+ {
+  "path": "native/math.c",
+  "qualified_name": "native.math.twice",
+  "kind": "function",
+  "start_line": 6,
+  "end_line": 6
+ },
+ {
+  "path": "native/math.h",
+  "qualified_name": "native.math",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 2
+ }
+]

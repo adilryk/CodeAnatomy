@@ -2,7 +2,8 @@
 
 ```mermaid
 flowchart LR
-  U[Browser: Next.js 3-pane] -- REST/SSE --> API[FastAPI]
+  U[Browser: Next.js 3-pane] -- same-origin /api/proxy --> P[Next.js proxy]
+  P -- REST/SSE + identity --> API[FastAPI]
   API --> PG[(Postgres + pgvector + FTS)]
   API --> R[(Redis)]
   API -- enqueue --> W[arq Worker]
@@ -59,12 +60,13 @@ codeviva/
 - `users(id, github_id, login, created_at)`
 - `repos(id, owner, name, visibility, default_branch, created_by)`
 - `snapshots(id, repo_id, commit_sha, status[queued|parsing|indexing|ready|failed], stats_json, summary_md)`
-- `files(id, snapshot_id, path, language, sha, loc)`
+- `files(id, snapshot_id, path, language, sha, loc, content)` — content is redacted (ADR 0004)
 - `symbols(id, file_id, name, qualified_name, kind[function|class|method|module], start_line, end_line, signature, docstring)`
 - `edges(id, snapshot_id, caller_symbol_id, callee_symbol_id NULL, callee_name, kind[call|import|inherit], line)`
-- `chunks(id, symbol_id, snapshot_id, text, tokens, embedding vector(1536), tsv tsvector)`  — HNSW index on embedding, GIN on tsv
+- `chunks(id, symbol_id, snapshot_id, path, start_line, end_line, symbol_name, text, search_text, tokens, embedding vector(1536), tsv tsvector GENERATED)`  — HNSW index on embedding, GIN on tsv
+- `embedding_cache(text_sha, model, embedding)` — re-index never re-pays for unchanged chunks
 - `conversations(id, user_id, snapshot_id)`, `messages(id, conversation_id, role, content, citations_json, created_at)`
-- `viva_sessions(id, user_id, snapshot_id, difficulty, status)`, `viva_questions(id, session_id, text, topic, expected_points_json, user_answer, score, feedback_md)`
+- `viva_sessions(id, user_id, snapshot_id, difficulty, status, focus)`, `viva_questions(id, session_id, position, text, topic, category, difficulty, expected_points_json, code_refs_json, model_answer, status, user_answer, score, covered/missed/incorrect_json, feedback_md)`
 - `usage_ledger(id, user_id, day, input_tokens, output_tokens, cost_usd)`
 
 ## Key design decisions
@@ -74,3 +76,5 @@ codeviva/
 4. **Call graph is best-effort** (static, name-based resolution with import tracking). Unresolved calls are kept with `callee_symbol_id = NULL` and flagged in traces — never silently dropped.
 5. **Streaming**: SSE events `token`, `citation`, `trace_step`, `done`, `error`.
 6. **LLM provider via LiteLLM** so users can bring their own key (BYOK) or use the demo budget.
+7. **Offline mode** (ADR 0002): with no key, answers are extractive and embeddings are hashed — the whole product still works and is still verified.
+8. **Same-origin proxy** (ADR 0003): the browser never sees the backend URL or any token.

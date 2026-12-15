@@ -13,9 +13,12 @@ You are building **CodeViva**: an LLM-powered GitHub repository analyzer that ex
 - DB: PostgreSQL 16 + `pgvector` + Postgres FTS (BM25-style) — one database for relational, vector, and keyword search
 - LLM: LangGraph for orchestration, LiteLLM as provider abstraction (never import a provider SDK directly in agents)
 - Parsing: `tree-sitter` + `tree-sitter-language-pack` (Python, JS/TS, Java, C/C++, Go first)
-- Frontend: Next.js 15 (App Router) + TypeScript strict + Tailwind + shadcn/ui + Monaco editor, SSE for streaming
+- Frontend: Next.js 15 (App Router) + TypeScript strict + Tailwind + shadcn/ui + Monaco editor, SSE for streaming (browser → same-origin `/api/proxy` → API, ADR 0003)
 - Auth: Auth.js; GitHub App (read-only Contents permission) for private repos; public repos need no auth
 - Infra: Docker Compose (`docker compose up` must work with zero manual steps), GitHub Actions CI
+
+## Offline mode
+With no LLM/embedding key the app runs deterministically offline (ADR 0002). Tests always run offline or with a scripted provider.
 
 ## Repo layout
 See `docs/ARCHITECTURE.md` §Repository layout. Never create top-level dirs not listed there.

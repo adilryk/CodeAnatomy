@@ -19,5 +19,6 @@ pnpm build
 - Validate every API response with `zod` (`lib/schemas.ts`); the API contract is `../docs/API_SPEC.md`.
 - Chat streaming: POST + fetch ReadableStream (not EventSource). Citations: `[path:start-end]` chips that drive the Monaco pane.
 - Monaco loaded with `next/dynamic` (`ssr: false`), read-only.
-- Never expose secrets or tokens client-side; backend URL via `NEXT_PUBLIC_API_URL`.
+- Never expose secrets or tokens client-side. The browser calls only `/api/proxy/*`; the route handler adds identity and forwards to server-only `API_URL` (ADR 0003).
+- Monaco is self-hosted (`scripts/copy-monaco.mjs` runs on `predev`/`prebuild`).
 - Every pane needs loading, empty and error states; keyboard accessible; dark mode.

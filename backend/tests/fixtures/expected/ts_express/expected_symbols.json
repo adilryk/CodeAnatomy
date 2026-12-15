@@ -1,0 +1,100 @@
+[
+ {
+  "path": "src/controllers/auth.ts",
+  "qualified_name": "src.controllers.auth",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 20
+ },
+ {
+  "path": "src/controllers/auth.ts",
+  "qualified_name": "src.controllers.auth.AuthController",
+  "kind": "class",
+  "start_line": 5,
+  "end_line": 18
+ },
+ {
+  "path": "src/controllers/auth.ts",
+  "qualified_name": "src.controllers.auth.AuthController.login",
+  "kind": "method",
+  "start_line": 7,
+  "end_line": 13
+ },
+ {
+  "path": "src/controllers/auth.ts",
+  "qualified_name": "src.controllers.auth.AuthController.fail",
+  "kind": "method",
+  "start_line": 15,
+  "end_line": 17
+ },
+ {
+  "path": "src/controllers/auth.ts",
+  "qualified_name": "src.controllers.auth.BaseController",
+  "kind": "class",
+  "start_line": 20,
+  "end_line": 20
+ },
+ {
+  "path": "src/index.ts",
+  "qualified_name": "src",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 12
+ },
+ {
+  "path": "src/index.ts",
+  "qualified_name": "src.createServer",
+  "kind": "function",
+  "start_line": 5,
+  "end_line": 10
+ },
+ {
+  "path": "src/lib/jwt.ts",
+  "qualified_name": "src.lib.jwt",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 6
+ },
+ {
+  "path": "src/lib/jwt.ts",
+  "qualified_name": "src.lib.jwt.signToken",
+  "kind": "function",
+  "start_line": 4,
+  "end_line": 6
+ },
+ {
+  "path": "src/routes.ts",
+  "qualified_name": "src.routes",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 7
+ },
+ {
+  "path": "src/services/users.ts",
+  "qualified_name": "src.services.users",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 14
+ },
+ {
+  "path": "src/services/users.ts",
+  "qualified_name": "src.services.users.findUser",
+  "kind": "function",
+  "start_line": 5,
+  "end_line": 7
+ },
+ {
+  "path": "src/services/users.ts",
+  "qualified_name": "src.services.users.checkPassword",
+  "kind": "function",
+  "start_line": 9,
+  "end_line": 10
+ },
+ {
+  "path": "src/services/users.ts",
+  "qualified_name": "src.services.users.hashPassword",
+  "kind": "function",
+  "start_line": 12,
+  "end_line": 14
+ }
+]

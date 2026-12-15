@@ -1,0 +1,177 @@
+[
+ {
+  "path": "app/__init__.py",
+  "qualified_name": "app",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 14
+ },
+ {
+  "path": "app/__init__.py",
+  "qualified_name": "app.create_app",
+  "kind": "function",
+  "start_line": 8,
+  "end_line": 14
+ },
+ {
+  "path": "app/auth.py",
+  "qualified_name": "app.auth",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 19
+ },
+ {
+  "path": "app/auth.py",
+  "qualified_name": "app.auth.register_routes",
+  "kind": "function",
+  "start_line": 7,
+  "end_line": 19
+ },
+ {
+  "path": "app/auth.py",
+  "qualified_name": "app.auth.register_routes.login",
+  "kind": "function",
+  "start_line": 10,
+  "end_line": 17
+ },
+ {
+  "path": "app/base.py",
+  "qualified_name": "app.base",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 12
+ },
+ {
+  "path": "app/base.py",
+  "qualified_name": "app.base.BaseService",
+  "kind": "class",
+  "start_line": 5,
+  "end_line": 12
+ },
+ {
+  "path": "app/base.py",
+  "qualified_name": "app.base.BaseService.__init__",
+  "kind": "method",
+  "start_line": 8,
+  "end_line": 9
+ },
+ {
+  "path": "app/base.py",
+  "qualified_name": "app.base.BaseService.log",
+  "kind": "method",
+  "start_line": 11,
+  "end_line": 12
+ },
+ {
+  "path": "app/broken.py",
+  "qualified_name": "app.broken",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 5
+ },
+ {
+  "path": "app/broken.py",
+  "qualified_name": "app.broken.ok",
+  "kind": "function",
+  "start_line": 1,
+  "end_line": 2
+ },
+ {
+  "path": "app/broken.py",
+  "qualified_name": "app.broken.broken",
+  "kind": "function",
+  "start_line": 4,
+  "end_line": 5
+ },
+ {
+  "path": "app/db.py",
+  "qualified_name": "app.db",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 18
+ },
+ {
+  "path": "app/db.py",
+  "qualified_name": "app.db.UserRepo",
+  "kind": "class",
+  "start_line": 6,
+  "end_line": 13
+ },
+ {
+  "path": "app/db.py",
+  "qualified_name": "app.db.UserRepo.find_user",
+  "kind": "method",
+  "start_line": 9,
+  "end_line": 10
+ },
+ {
+  "path": "app/db.py",
+  "qualified_name": "app.db.UserRepo.add_user",
+  "kind": "method",
+  "start_line": 12,
+  "end_line": 13
+ },
+ {
+  "path": "app/db.py",
+  "qualified_name": "app.db.init_db",
+  "kind": "function",
+  "start_line": 16,
+  "end_line": 18
+ },
+ {
+  "path": "app/security.py",
+  "qualified_name": "app.security",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 13
+ },
+ {
+  "path": "app/security.py",
+  "qualified_name": "app.security.hash_password",
+  "kind": "function",
+  "start_line": 6,
+  "end_line": 8
+ },
+ {
+  "path": "app/security.py",
+  "qualified_name": "app.security.verify_password",
+  "kind": "function",
+  "start_line": 11,
+  "end_line": 13
+ },
+ {
+  "path": "app/services.py",
+  "qualified_name": "app.services",
+  "kind": "module",
+  "start_line": 1,
+  "end_line": 27
+ },
+ {
+  "path": "app/services.py",
+  "qualified_name": "app.services.AuthService",
+  "kind": "class",
+  "start_line": 9,
+  "end_line": 27
+ },
+ {
+  "path": "app/services.py",
+  "qualified_name": "app.services.AuthService.__init__",
+  "kind": "method",
+  "start_line": 12,
+  "end_line": 14
+ },
+ {
+  "path": "app/services.py",
+  "qualified_name": "app.services.AuthService.login",
+  "kind": "method",
+  "start_line": 16,
+  "end_line": 24
+ },
+ {
+  "path": "app/services.py",
+  "qualified_name": "app.services.AuthService._issue_token",
+  "kind": "method",
+  "start_line": 26,
+  "end_line": 27
+ }
+]

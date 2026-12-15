@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01T20:44:06+00:00",
+  "llm_model": "offline",
+  "embedding_model": "hash-1536",
+  "questions": 105,
+  "recall@3": 0.8,
+  "recall@8": 0.905,
+  "mrr": 0.718,
+  "citation_valid": 1.0,
+  "must_mention": 0.4,
+  "latency_p50_s": 0.039,
+  "latency_p95_s": 0.061,
+  "cost_per_answer_usd": 0.0
+}

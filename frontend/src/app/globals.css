@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 222 30% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 30% 14%;
+    --muted: 40 14% 92%;
+    --muted-foreground: 222 10% 40%;
+    --border: 40 10% 84%;
+    --primary: 243 62% 52%;
+    --primary-foreground: 0 0% 100%;
+    --accent: 172 60% 34%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 70% 48%;
+    --success: 152 58% 32%;
+    --warning: 32 90% 40%;
+    --ring: 243 62% 52%;
+    --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .dark {
+    --background: 225 20% 9%;
+    --foreground: 40 20% 92%;
+    --card: 225 18% 12%;
+    --card-foreground: 40 20% 92%;
+    --muted: 225 14% 18%;
+    --muted-foreground: 225 10% 64%;
+    --border: 225 12% 22%;
+    --primary: 243 80% 72%;
+    --primary-foreground: 225 30% 10%;
+    --accent: 172 50% 52%;
+    --accent-foreground: 225 30% 10%;
+    --destructive: 0 72% 62%;
+    --success: 152 50% 52%;
+    --warning: 38 92% 60%;
+    --ring: 243 80% 72%;
+  }
+  * {
+    @apply border-border;
+  }
+  html,
+  body {
+    @apply h-full bg-background text-foreground antialiased;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-1 ring-offset-background;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Markdown answers */
+.prose-cv {
+  @apply text-sm leading-relaxed;
+}
+.prose-cv p {
+  @apply my-2;
+}
+.prose-cv ul {
+  @apply my-2 list-disc pl-5;
+}
+.prose-cv ol {
+  @apply my-2 list-decimal pl-5;
+}
+.prose-cv li {
+  @apply my-1;
+}
+.prose-cv h1 {
+  @apply mb-2 mt-3 text-lg font-semibold;
+}
+.prose-cv h2 {
+  @apply mb-2 mt-4 text-base font-semibold;
+}
+.prose-cv h3 {
+  @apply mb-1 mt-3 text-sm font-semibold;
+}
+.prose-cv code {
+  @apply rounded bg-muted px-1 py-0.5 font-mono text-[0.85em];
+}
+.prose-cv pre {
+  @apply my-2 overflow-x-auto rounded-md bg-muted p-3 text-xs;
+}
+.prose-cv pre code {
+  @apply bg-transparent p-0;
+}
+.prose-cv table {
+  @apply my-2 w-full border-collapse text-xs;
+}
+.prose-cv th,
+.prose-cv td {
+  @apply border border-border px-2 py-1 text-left;
+}
+.prose-cv blockquote {
+  @apply border-l-2 border-border pl-3 text-muted-foreground;
+}
+.prose-cv a {
+  @apply text-primary underline underline-offset-2;
+}
+
+/* Monaco citation highlight */
+.cv-cited-line {
+  background: hsl(var(--primary) / 0.14);
+}
+.cv-cited-glyph {
+  border-left: 3px solid hsl(var(--primary));
+}
+.cv-trace-glyph::before {
+  content: "▸";
+  color: hsl(var(--accent));
+  font-size: 12px;
+  cursor: pointer;
+  padding-left: 4px;
+}

@@ -1,0 +1,21 @@
+# Caddy: automatic HTTPS for CodeViva. Only the web app is exposed; it reaches the API
+# internally through its /api/proxy route, so the API is never public.
+{
+	email {$ACME_EMAIL}
+}
+
+{$DOMAIN} {
+	encode zstd gzip
+	reverse_proxy web:3000 {
+		# keep streamed chat answers (SSE) flowing immediately
+		flush_interval -1
+	}
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		-Server
+	}
+	log {
+		output stdout
+		format console
+	}
+}

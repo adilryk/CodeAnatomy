@@ -1,0 +1,5 @@
+{
+  "itsdangerous": {"url": "https://github.com/pallets/itsdangerous", "ref": "2.2.0", "sha": "096c8d42545d3b68ea21a4f890fb2b2d8979c0bd"},
+  "ky": {"url": "https://github.com/sindresorhus/ky", "ref": "v1.7.2", "sha": "3ba40cc6333cf1847c02c51744e22ab7c04407f5"},
+  "mux": {"url": "https://github.com/gorilla/mux", "ref": "v1.8.1", "sha": "b4617d0b9670ad14039b2739167fd35a60f557c5"}
+}

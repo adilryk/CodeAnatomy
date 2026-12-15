@@ -1,0 +1,46 @@
+# Production override for a public server (e.g. Oracle Cloud Always Free).
+#
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+#
+# Differences from local dev:
+#   * Caddy terminates HTTPS (automatic Let's Encrypt certificate for $DOMAIN)
+#   * only ports 80/443 are public; the API, database and Redis are internal only
+#   * everything restarts automatically after a reboot
+# Requires Docker Compose v2.24+ (for `!reset`).
+
+services:
+  caddy:
+    image: caddy:2.8-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      DOMAIN: ${DOMAIN:?Set DOMAIN in .env (e.g. codeviva.duckdns.org)}
+      ACME_EMAIL: ${ACME_EMAIL:?Set ACME_EMAIL in .env (used for HTTPS certificate notices)}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      web: { condition: service_healthy }
+
+  api:
+    ports: !reset []
+    environment:
+      CORS_ORIGINS: https://${DOMAIN}
+      APP_ENV: production
+
+  worker:
+    environment:
+      APP_ENV: production
+
+  web:
+    ports: !reset []
+    environment:
+      AUTH_URL: https://${DOMAIN}
+
+volumes:
+  caddy_data:
+  caddy_config:

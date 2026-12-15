@@ -1,0 +1,13 @@
+title = "CodeViva gitleaks config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Deliberately fake secrets used to test redaction and injection defences"
+paths = [
+  '''backend/tests/fixtures/''',
+  '''backend/tests/unit/test_redact\.py''',
+  '''backend/tests/unit/test_graph_and_llm\.py''',
+  '''backend/tests/integration/test_index_and_api\.py''',
+]

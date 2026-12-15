@@ -68,3 +68,9 @@ tmp/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# --- CodeViva generated ---
+frontend/public/monaco/
+backend/tests/eval/latest.json
+backend/tests/eval/reports/
+backend/tests/eval/.cache/
