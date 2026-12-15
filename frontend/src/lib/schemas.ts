@@ -29,7 +29,7 @@ export const SnapshotSchema = z.object({
   progress: z.number(),
   error: z.string().nullable(),
   error_code: z.string().nullable().optional(),
-  stats: z.record(z.unknown()),
+  stats: z.record(z.string(), z.unknown()),
   created_at: z.string(),
 });
 export type Snapshot = z.infer<typeof SnapshotSchema>;
@@ -145,7 +145,7 @@ export const MessageSchema = z.object({
   role: z.string(),
   content: z.string(),
   citations: z.array(CitationSchema),
-  meta: z.record(z.unknown()),
+  meta: z.record(z.string(), z.unknown()),
   feedback: z.number().nullable(),
   created_at: z.string(),
 });
