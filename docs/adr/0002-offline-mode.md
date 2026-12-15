@@ -1,5 +1,0 @@
-# ADR 0002: Deterministic offline mode when no LLM key is configured
-Status: accepted
-Context: `git clone && cp .env.example .env && docker compose up` must yield a working app with zero manual steps, but an LLM/embedding key is a manual step and costs money. Tests must never call real LLMs.
-Decision: `LLMClient` picks `OfflineProvider` when `LLM_MODEL=offline` or no provider key is present (LiteLLM `validate_environment`). Every call site passes a `fallback` that builds an extractive answer from structured data (retrieved chunks, trace steps, rubric keywords). Embeddings fall back to a signed feature-hashing `HashEmbedder` with the same dimension. Each snapshot records its embedding model so queries use the matching one. BYOK headers switch a single request to the online provider.
-Consequences: The full product (index → cited answers → traces → viva → exports) works offline and the verifier still applies. Quality is lower than with an LLM (keyword-overlap grading, extractive prose), which the UI labels as "Offline mode".
