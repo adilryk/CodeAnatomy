@@ -29,8 +29,10 @@ jobs:
       - uses: astral-sh/setup-uv@v5
       - name: pip-audit
         working-directory: backend
-        run: uv export --frozen --no-dev --format requirements-txt > /tmp/req.txt && uvx pip-audit -r /tmp/req.txt
+        run: uv export --frozen --no-dev --format requirements-txt > /tmp/req.txt && uvx --python 3.12 pip-audit -r /tmp/req.txt
       - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: frontend/package.json
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -46,7 +48,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: docker build -t codeviva-${{ matrix.service }}:scan ./${{ matrix.service }}
-      - uses: aquasecurity/trivy-action@0.28.0
+      - uses: aquasecurity/trivy-action@v0.36.0
         with:
           image-ref: codeviva-${{ matrix.service }}:scan
           severity: CRITICAL,HIGH
