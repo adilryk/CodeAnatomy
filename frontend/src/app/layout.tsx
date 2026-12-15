@@ -3,9 +3,9 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: { default: "CodeViva — understand any GitHub repo", template: "%s · CodeViva" },
+  title: { default: "CodeAnatomy — dissect any GitHub repo", template: "%s · CodeAnatomy" },
   description:
-    "Plain-English explanations of GitHub repositories with verified code citations, execution-path tracing and a viva examiner mode.",
+    "Dissect any GitHub repo in plain English — verified line citations, step-by-step execution traces, and an AI viva examiner.",
 };
 
 export const viewport: Viewport = {

@@ -98,7 +98,7 @@ export function SettingsView() {
               <a href="/api/auth/signin" className="inline-flex items-center gap-2 rounded-md border border-border px-3 py-2 text-sm hover:bg-muted"><Github className="h-4 w-4" /> Sign in with GitHub</a>
             )
           ) : (
-            <p className="text-sm text-muted-foreground">You&apos;re using CodeViva anonymously. Sign-in is not configured on this server.</p>
+            <p className="text-sm text-muted-foreground">You&apos;re using CodeAnatomy anonymously. Sign-in is not configured on this server.</p>
           )}
           <div>
             <Button variant="destructive" onClick={() => void removeData()} disabled={deleting}>

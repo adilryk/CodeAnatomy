@@ -68,7 +68,7 @@ def render_study_guide(g: StudyGuide) -> str:
     out = [
         f"# Study guide — {g.repo}",
         "",
-        f"_Commit `{g.commit_sha[:7]}` · generated {_now()} by CodeViva_",
+        f"_Commit `{g.commit_sha[:7]}` · generated {_now()} by CodeAnatomy_",
         "",
         "## 1. Overview",
         "",
@@ -173,7 +173,7 @@ def render_viva_report(
     out = [
         f"# Viva report — {repo}",
         "",
-        f"_Commit `{commit_sha[:7]}` · difficulty **{difficulty}** · generated {_now()} by CodeViva_",
+        f"_Commit `{commit_sha[:7]}` · difficulty **{difficulty}** · generated {_now()} by CodeAnatomy_",
         "",
         f"**Overall score: {overall_score(questions)}/100**",
         "",

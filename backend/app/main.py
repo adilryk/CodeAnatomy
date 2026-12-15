@@ -74,7 +74,7 @@ def create_app(settings: Settings | None = None, services: Services | None = Non
             await svc.engine.dispose()
 
     app = FastAPI(
-        title="CodeViva API",
+        title="CodeAnatomy API",
         version="0.1.0",
         lifespan=lifespan,
         docs_url=f"{API_PREFIX}/docs",

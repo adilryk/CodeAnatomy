@@ -1,6 +1,6 @@
 ---
 name: langgraph-agents
-description: Use when implementing LangGraph nodes, state, prompts, structured outputs, the citation verifier, retry loop or streaming for CodeViva chat and viva agents.
+description: Use when implementing LangGraph nodes, state, prompts, structured outputs, the citation verifier, retry loop or streaming for CodeAnatomy chat and viva agents.
 ---
 # LangGraph agents
 

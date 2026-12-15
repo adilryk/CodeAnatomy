@@ -25,14 +25,16 @@ async def installation_token(
     http: httpx.AsyncClient, app_id: str, private_key_pem: str, repo: RepoRef
 ) -> str:
     if not app_id or not private_key_pem:
-        raise AppError("not_found", "Private repositories need the CodeViva GitHub App configured.")
+        raise AppError(
+            "not_found", "Private repositories need the CodeAnatomy GitHub App configured."
+        )
     token = app_jwt(app_id, private_key_pem)
     headers = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
     r = await http.get(f"{API}/repos/{repo.full_name}/installation", headers=headers)
     if r.status_code == 404:
         raise AppError(
             "not_found",
-            "CodeViva isn't installed on this repository. Use 'Connect GitHub (read-only)'.",
+            "CodeAnatomy isn't installed on this repository. Use 'Connect GitHub (read-only)'.",
             install_required=True,
         )
     r.raise_for_status()

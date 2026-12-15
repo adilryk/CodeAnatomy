@@ -1,4 +1,4 @@
-title = "CodeViva gitleaks config"
+title = "CodeAnatomy gitleaks config"
 
 [extend]
 useDefault = true

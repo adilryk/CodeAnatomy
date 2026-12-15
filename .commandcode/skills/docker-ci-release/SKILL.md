@@ -1,6 +1,6 @@
 ---
 name: docker-ci-release
-description: Use when writing Dockerfiles, docker-compose, Makefile targets, pre-commit, GitHub Actions workflows, dependency scanning or release automation for CodeViva.
+description: Use when writing Dockerfiles, docker-compose, Makefile targets, pre-commit, GitHub Actions workflows, dependency scanning or release automation for CodeAnatomy.
 ---
 # Docker, CI & release
 

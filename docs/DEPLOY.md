@@ -1,6 +1,6 @@
-# Deploying CodeViva on Oracle Cloud (Always Free)
+# Deploying CodeAnatomy on Oracle Cloud (Always Free)
 
-This guide puts CodeViva on a free Oracle Cloud server with a free domain and automatic HTTPS. Afterwards it runs 24/7 without your laptop.
+This guide puts CodeAnatomy on a free Oracle Cloud server with a free domain and automatic HTTPS. Afterwards it runs 24/7 without your laptop.
 
 ```
 Internet ──HTTPS──▶ Caddy (:443) ──▶ web (Next.js) ──internal──▶ api ──▶ db, redis
@@ -21,11 +21,11 @@ Only Caddy is reachable from the internet. The API, database and Redis stay on D
 
 ## 2. Create the server
 **Compute → Instances → Create instance**
-1. **Name:** `codeviva`
+1. **Name:** `codeanatomy`
 2. **Image:** *Change image* → **Canonical Ubuntu 24.04** (pick the build for Arm/aarch64).
 3. **Shape:** *Change shape* → **Ampere** → `VM.Standard.A1.Flex` → **2 OCPUs, 12 GB memory** (or whatever the current Always Free limit is).
 4. **Networking:** keep the default VCN and make sure **Assign a public IPv4 address** is on.
-5. **SSH keys:** *Generate a key pair for me* → **download the private key** (e.g. `codeviva.key`). Without it you can't log in.
+5. **SSH keys:** *Generate a key pair for me* → **download the private key** (e.g. `codeanatomy.key`). Without it you can't log in.
 6. **Boot volume:** 100 GB is plenty (the free allowance covers 200 GB total).
 7. **Create**, then copy the **Public IP address** from the instance page.
 
@@ -44,7 +44,7 @@ Only Caddy is reachable from the internet. The API, database and Redis stay on D
 ## 4. Get a free domain (DuckDNS)
 HTTPS needs a domain name.
 1. Go to **duckdns.org** and sign in (e.g. with GitHub).
-2. Add a subdomain, e.g. `mycodeviva` → you get `mycodeviva.duckdns.org`.
+2. Add a subdomain, e.g. `mycodeanatomy` → you get `mycodeanatomy.duckdns.org`.
 3. Put your server's **public IP** in the *current ip* box → **update ip**.
 
 (Any domain you own works too: create an `A` record pointing at the server's IP.)
@@ -52,25 +52,25 @@ HTTPS needs a domain name.
 ## 5. Log in to the server (from Windows PowerShell)
 ```powershell
 # one-time: restrict the key file's permissions, or SSH refuses to use it
-icacls "C:\path\to\codeviva.key" /inheritance:r /grant:r "$($env:USERNAME):(R)"
+icacls "C:\path\to\codeanatomy.key" /inheritance:r /grant:r "$($env:USERNAME):(R)"
 
-ssh -i "C:\path\to\codeviva.key" ubuntu@YOUR_SERVER_IP
+ssh -i "C:\path\to\codeanatomy.key" ubuntu@YOUR_SERVER_IP
 ```
 Type `yes` the first time. You're now on the server.
 
 ## 6. Put the code on the server
 **Option A — GitHub (recommended, makes updates easy).** Push the project to a GitHub repository from your laptop, then on the server:
 ```bash
-git clone https://github.com/YOUR_USERNAME/codeviva.git
-cd codeviva
+git clone https://github.com/adilryk/Codex.git codeanatomy
+cd codeanatomy
 ```
 For a **private** repo, GitHub will ask for a username and a *personal access token* (GitHub → Settings → Developer settings → Fine-grained tokens, read access to that repo) instead of your password.
 
 **Option B — copy directly from your laptop** (run in PowerShell on your laptop, not on the server):
 ```powershell
-scp -i "C:\path\to\codeviva.key" -r "C:\Users\sohail computer\Downloads\Codex-main\Codex-main" ubuntu@YOUR_SERVER_IP:~/codeviva
+scp -i "C:\path\to\codeanatomy.key" -r "C:\Users\sohail computer\Downloads\Codex-main\Codex-main" ubuntu@YOUR_SERVER_IP:~/codeanatomy
 ```
-Then on the server: `cd ~/codeviva`.
+Then on the server: `cd ~/codeanatomy`.
 
 ## 7. Run the setup script
 On the server, inside the project folder:
@@ -78,13 +78,13 @@ On the server, inside the project folder:
 bash scripts/deploy-oracle.sh
 ```
 It installs Docker, opens the firewall, and asks for:
-- **your domain** (e.g. `mycodeviva.duckdns.org`)
+- **your domain** (e.g. `mycodeanatomy.duckdns.org`)
 - **an email** (Let's Encrypt sends certificate notices there)
 - **an OpenAI API key** (optional; press Enter for the free offline mode)
 
 It then builds and starts everything. The first build takes 5–15 minutes on the Arm server. When it prints **Done**, open:
 
-**https://mycodeviva.duckdns.org**
+**https://mycodeanatomy.duckdns.org**
 
 The first page load can take a few seconds while Caddy fetches the HTTPS certificate.
 

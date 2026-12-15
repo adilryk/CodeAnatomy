@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# One-shot CodeViva setup for an Ubuntu server (written for Oracle Cloud Always Free, works on
+# One-shot CodeAnatomy setup for an Ubuntu server (written for Oracle Cloud Always Free, works on
 # any Ubuntu 22.04/24.04 VPS). Run from the repository root on the server:
 #
 #     bash scripts/deploy-oracle.sh
@@ -9,7 +9,7 @@
 #   2. opens ports 80/443 in the server's own firewall (Oracle's Ubuntu images block them)
 #   3. creates .env (asks for your domain, email and optional LLM key; generates AUTH_SECRET)
 #   4. checks that your domain points at this server
-#   5. builds and starts CodeViva with HTTPS (docker-compose.prod.yml + Caddy)
+#   5. builds and starts CodeAnatomy with HTTPS (docker-compose.prod.yml + Caddy)
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
@@ -68,7 +68,7 @@ if [ ! -f .env ]; then
 fi
 DOMAIN="$(get_env DOMAIN)"
 if [ -z "$DOMAIN" ]; then
-  read -rp "Your domain for CodeViva (e.g. mycodeviva.duckdns.org): " DOMAIN
+  read -rp "Your domain for CodeAnatomy (e.g. mycodeanatomy.duckdns.org): " DOMAIN
   set_env DOMAIN "$DOMAIN"
 fi
 if [ -z "$(get_env ACME_EMAIL)" ]; then
@@ -101,7 +101,7 @@ else
 fi
 
 # --- 5. Build and start ------------------------------------------------------------------
-say "Building and starting CodeViva (the first build takes 5-15 minutes)"
+say "Building and starting CodeAnatomy (the first build takes 5-15 minutes)"
 "${COMPOSE[@]}" up -d --build
 
 say "Waiting for the app to become healthy"

@@ -17,7 +17,7 @@ flowchart LR
 
 ## Repository layout
 ```
-codeviva/
+codeanatomy/
 ├─ .commandcode/skills/  (11 agent skills, see AGENTS.md)
 ├─ AGENTS.md  CLAUDE.md  README.md  LICENSE  Makefile  docker-compose.yml  .env.example
 ├─ .pre-commit-config.yaml  .gitleaks.toml  .editorconfig

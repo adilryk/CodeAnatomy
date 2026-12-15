@@ -1,6 +1,6 @@
 ---
 name: eval-harness
-description: Use when building or running CodeViva evaluation - golden question sets, retrieval/citation/groundedness metrics, baselines and the CI regression gate.
+description: Use when building or running CodeAnatomy evaluation - golden question sets, retrieval/citation/groundedness metrics, baselines and the CI regression gate.
 ---
 # Eval harness
 

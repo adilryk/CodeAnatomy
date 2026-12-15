@@ -1,6 +1,6 @@
 ---
 name: tree-sitter-parsing
-description: Use when implementing or changing code parsing in CodeViva - Tree-sitter setup, per-language symbol extractors, imports, call-graph edges, and parser fixtures/tests.
+description: Use when implementing or changing code parsing in CodeAnatomy - Tree-sitter setup, per-language symbol extractors, imports, call-graph edges, and parser fixtures/tests.
 ---
 # Tree-sitter parsing & call graph
 

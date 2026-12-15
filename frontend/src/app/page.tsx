@@ -14,9 +14,14 @@ export default function Home() {
   return (
     <div className="flex min-h-full flex-col">
       <header className="flex items-center justify-between px-6 py-4">
-        <span className="text-lg font-semibold tracking-tight">
-          Code<span className="text-primary">Viva</span>
-        </span>
+        <div className="flex min-w-0 items-center gap-3">
+          <span className="text-lg font-semibold tracking-tight">
+            Code<span className="text-primary">Anatomy</span>
+          </span>
+          <span className="hidden max-w-xl border-l border-border pl-3 text-xs text-muted-foreground md:block">
+            Dissect any GitHub repo in plain English — verified line citations, step-by-step execution traces, and an AI viva examiner.
+          </span>
+        </div>
         <nav className="flex items-center gap-2 text-sm">
           <Link href="/settings" className="rounded px-2 py-1 text-muted-foreground hover:text-foreground">Settings</Link>
           <ThemeToggle />
@@ -24,10 +29,10 @@ export default function Home() {
       </header>
       <main id="main" className="flex flex-1 flex-col items-center px-6 pb-16 pt-12 sm:pt-20">
         <h1 className="max-w-2xl text-center text-3xl font-semibold tracking-tight sm:text-5xl">
-          Understand any GitHub repo in plain English.
+          Dissect any GitHub repo in plain English.
         </h1>
         <p className="mt-4 max-w-xl text-center text-muted-foreground">
-          Paste a repository. Ask how it works, follow its execution paths, and rehearse your viva with an AI examiner.
+          Verified line citations, step-by-step execution traces, and an AI viva examiner.
         </p>
         <div className="mt-10 flex w-full justify-center">
           <StartForm />

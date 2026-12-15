@@ -1,6 +1,6 @@
 ---
 name: task-runner
-description: Use at the start of every CodeViva work session to pick, plan, implement, verify and close exactly one task from docs/TASKS.md. Also use when a task fails twice or the user says "next task".
+description: Use at the start of every CodeAnatomy work session to pick, plan, implement, verify and close exactly one task from docs/TASKS.md. Also use when a task fails twice or the user says "next task".
 ---
 # Task runner
 

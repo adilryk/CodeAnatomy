@@ -1,6 +1,6 @@
 ---
 name: security-guardrails
-description: Use when touching tar/zip extraction, GitHub auth, secret redaction, prompt-injection defenses, rate limiting, token budgets, CORS/headers or anything that handles untrusted repo content in CodeViva.
+description: Use when touching tar/zip extraction, GitHub auth, secret redaction, prompt-injection defenses, rate limiting, token budgets, CORS/headers or anything that handles untrusted repo content in CodeAnatomy.
 ---
 # Security guardrails
 

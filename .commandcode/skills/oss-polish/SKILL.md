@@ -1,6 +1,6 @@
 ---
 name: oss-polish
-description: Use for CodeViva's final open-source and recruiter-facing polish - README, demo GIF, badges, CONTRIBUTING, templates, ADRs, changelog, hosted demo, and the CV/viva write-up of the project itself.
+description: Use for CodeAnatomy's final open-source and recruiter-facing polish - README, demo GIF, badges, CONTRIBUTING, templates, ADRs, changelog, hosted demo, and the CV/viva write-up of the project itself.
 ---
 # OSS polish
 

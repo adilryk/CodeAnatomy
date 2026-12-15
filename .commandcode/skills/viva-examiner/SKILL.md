@@ -1,6 +1,6 @@
 ---
 name: viva-examiner
-description: Use when implementing CodeViva examiner mode - question generation, rubric grading, weak-spot reports, viva API/UI, and Markdown/Anki exports.
+description: Use when implementing CodeAnatomy examiner mode - question generation, rubric grading, weak-spot reports, viva API/UI, and Markdown/Anki exports.
 ---
 # Viva examiner
 

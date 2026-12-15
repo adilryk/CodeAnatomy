@@ -55,7 +55,7 @@ def _headers(token: str | None) -> dict[str, str]:
     h = {
         "Accept": "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
-        "User-Agent": "CodeViva",
+        "User-Agent": "CodeAnatomy",
     }
     if token:
         h["Authorization"] = f"Bearer {token}"

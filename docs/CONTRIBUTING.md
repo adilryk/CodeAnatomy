@@ -1,4 +1,4 @@
-# Contributing to CodeViva
+# Contributing to CodeAnatomy
 
 1. Read `AGENTS.md`, then pick the first unchecked task in `docs/TASKS.md`.
 2. `make setup`, then run Postgres (pgvector) + Redis (`docker compose up db redis`).

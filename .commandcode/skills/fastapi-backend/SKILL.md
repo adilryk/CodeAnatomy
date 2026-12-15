@@ -1,6 +1,6 @@
 ---
 name: fastapi-backend
-description: Use when building CodeViva backend pieces - FastAPI routers, SQLAlchemy models, Alembic migrations, arq jobs, SSE endpoints, error handling, config and backend tests.
+description: Use when building CodeAnatomy backend pieces - FastAPI routers, SQLAlchemy models, Alembic migrations, arq jobs, SSE endpoints, error handling, config and backend tests.
 ---
 # FastAPI backend
 

@@ -1,4 +1,4 @@
-"""Seed the demo snapshot so visitors can try CodeViva without waiting.
+"""Seed the demo snapshot so visitors can try CodeAnatomy without waiting.
 
   uv run python ../scripts/seed_demo.py                       # index DEMO_REPO_URL @ DEMO_REPO_REF from GitHub
   uv run python ../scripts/seed_demo.py --path ./some/dir --name me/project   # index a local folder

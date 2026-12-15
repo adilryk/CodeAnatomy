@@ -1,6 +1,6 @@
 ---
 name: nextjs-frontend
-description: Use when building the CodeViva Next.js UI - three-pane layout, chat streaming, Monaco code viewer with citation jump, trace view, viva pages, auth and frontend tests.
+description: Use when building the CodeAnatomy Next.js UI - three-pane layout, chat streaming, Monaco code viewer with citation jump, trace view, viva pages, auth and frontend tests.
 ---
 # Next.js frontend
 

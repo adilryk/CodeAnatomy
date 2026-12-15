@@ -58,7 +58,7 @@ async function proxy(req: NextRequest, ctx: { params: Promise<{ path: string[] }
     });
   } catch {
     return Response.json(
-      { code: "upstream_error", detail: "The CodeViva API is unreachable. Is the backend running?", status: 502 },
+      { code: "upstream_error", detail: "The CodeAnatomy API is unreachable. Is the backend running?", status: 502 },
       { status: 502 },
     );
   }

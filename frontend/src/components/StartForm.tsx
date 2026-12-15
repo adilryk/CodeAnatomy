@@ -42,7 +42,7 @@ export function StartForm() {
       setSnapshotId(res.snapshot_id);
     } catch (e) {
       setError(e instanceof ApiError ? e : null);
-      if (!(e instanceof ApiError)) setError(new ApiError(0, { code: "upstream_error", detail: "Couldn't reach CodeViva. Is the backend running?", status: 0 }));
+      if (!(e instanceof ApiError)) setError(new ApiError(0, { code: "upstream_error", detail: "Couldn't reach CodeAnatomy. Is the backend running?", status: 0 }));
     } finally {
       setSubmitting(false);
     }

@@ -1,4 +1,4 @@
-# UX FLOWS — how the user interacts with CodeViva
+# UX FLOWS — how the user interacts with CodeAnatomy
 
 Primary users: **Student** (preparing a viva on their own repo) and **Recruiter/visitor** (trying the demo in 60 seconds). Every flow below is an e2e acceptance test (see TESTING.md).
 

@@ -147,7 +147,7 @@ async def viva_anki(session_id: uuid.UUID, session: SessionDep, user: UserDep) -
             q.text,
             q.model_answer
             + ("\n\nCode: " + ", ".join(q.code_refs_json) if q.code_refs_json else ""),
-            ["codeviva", repo.name, snap.commit_sha[:7], q.category, stamp],
+            ["codeanatomy", repo.name, snap.commit_sha[:7], q.category, stamp],
         )
         for q in qs
     ]

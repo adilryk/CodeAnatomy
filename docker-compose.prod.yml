@@ -17,7 +17,7 @@ services:
       - "443:443"
       - "443:443/udp"
     environment:
-      DOMAIN: ${DOMAIN:?Set DOMAIN in .env (e.g. codeviva.duckdns.org)}
+      DOMAIN: ${DOMAIN:?Set DOMAIN in .env (e.g. codeanatomy.duckdns.org)}
       ACME_EMAIL: ${ACME_EMAIL:?Set ACME_EMAIL in .env (used for HTTPS certificate notices)}
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro

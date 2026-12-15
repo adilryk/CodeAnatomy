@@ -1,6 +1,6 @@
 ---
 name: hybrid-retrieval
-description: Use when building chunking, embeddings, pgvector/FTS indexes, hybrid RRF search, graph expansion or reranking for CodeViva.
+description: Use when building chunking, embeddings, pgvector/FTS indexes, hybrid RRF search, graph expansion or reranking for CodeAnatomy.
 ---
 # Hybrid retrieval
 

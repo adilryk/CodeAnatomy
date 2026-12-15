@@ -22,10 +22,10 @@ import {
 export const API_BASE = "/api/proxy";
 
 const FRIENDLY: Record<string, string> = {
-  repo_too_large: "This repository is too big for CodeViva (limit: 100 MB, 5,000 files).",
+  repo_too_large: "This repository is too big for CodeAnatomy (limit: 100 MB, 5,000 files).",
   rate_limited: "You're going a bit fast. Please wait a moment and try again.",
   budget_exceeded: "Today's free budget is used up. Add your own API key in Settings to keep going.",
-  unsupported_language: "No supported code found. CodeViva reads Python, JavaScript, TypeScript, Java, Go, C and C++.",
+  unsupported_language: "No supported code found. CodeAnatomy reads Python, JavaScript, TypeScript, Java, Go, C and C++.",
   index_in_progress: "This repository is still being indexed — hang on a few seconds.",
   not_found: "We couldn't find that.",
   service_disabled: "The shared demo budget is switched off. Add your own API key in Settings.",

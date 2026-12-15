@@ -1,6 +1,6 @@
-# AGENTS.md — CodeViva (working name)
+# AGENTS.md — CodeAnatomy
 
-You are building **CodeViva**: an LLM-powered GitHub repository analyzer that explains code in plain English, traces execution paths, and runs a viva "examiner mode". Read this file fully before every session.
+You are building **CodeAnatomy**: an LLM-powered GitHub repository analyzer that explains code in plain English, traces execution paths, and runs a viva "examiner mode". Read this file fully before every session.
 
 ## Read order (every session)
 1. `AGENTS.md` (this file)

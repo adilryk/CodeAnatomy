@@ -1,4 +1,4 @@
-# Caddy: automatic HTTPS for CodeViva. Only the web app is exposed; it reaches the API
+# Caddy: automatic HTTPS for CodeAnatomy. Only the web app is exposed; it reaches the API
 # internally through its /api/proxy route, so the API is never public.
 {
 	email {$ACME_EMAIL}

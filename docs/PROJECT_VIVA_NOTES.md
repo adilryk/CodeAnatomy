@@ -1,4 +1,4 @@
-# CodeViva — project viva notes (author's defence sheet)
+# CodeAnatomy — project viva notes (author's defence sheet)
 
 ## Problem
 Students (and reviewers) need to understand an unfamiliar or half-remembered codebase fast and be able to *defend* it. Generic chat-with-code tools answer confidently but unverifiably and don't model execution flow.

@@ -69,7 +69,7 @@ tmp/
 Thumbs.db
 desktop.ini
 
-# --- CodeViva generated ---
+# --- CodeAnatomy generated ---
 frontend/public/monaco/
 backend/tests/eval/latest.json
 backend/tests/eval/reports/

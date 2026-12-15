@@ -7,6 +7,8 @@ All notable changes are documented here ([Keep a Changelog](https://keepachangel
 - Windows support for running the backend outside Docker (`app/core/winloop.py`).
 - Eval set grows to 105 questions with three real repositories pinned by commit (itsdangerous, ky, gorilla/mux); per-repo metrics in eval reports.
 - README demo GIF.
+### Changed
+- Project renamed from CodeViva to CodeAnatomy. Internal identifiers (database, Compose project and package names) keep the old name so existing data still works.
 ### Fixed
 - Frontend Docker build no longer depends on Corepack (Node 22.12's Corepack rejects npm's new signing keys).
 - An empty `OPENAI_API_KEY=` (as shipped in `.env.example`) no longer disables offline mode.

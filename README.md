@@ -1,10 +1,8 @@
-# CodeViva
-
-> Understand any GitHub repo in plain English: ask questions, get answers that cite exact lines, trace how code runs, and rehearse your viva with an AI examiner.
+# CodeAnatomy <sub><sup>Dissect any GitHub repo in plain English — verified line citations, step-by-step execution traces, and an AI viva examiner.</sup></sub>
 
 [![CI](https://github.com/adilryk/Codex/actions/workflows/ci.yml/badge.svg)](https://github.com/adilryk/Codex/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) ![Python 3.12](https://img.shields.io/badge/python-3.12-blue) ![Next.js 15](https://img.shields.io/badge/Next.js-15-black)
 
-![CodeViva demo: paste a repo URL, ask a question, click a citation, trace a call path, answer a viva question](docs/assets/codeviva-demo.gif)
+![CodeAnatomy demo: paste a repo URL, ask a question, click a citation, trace a call path, answer a viva question](docs/assets/codeviva-demo.gif)
 
 <sub>Recorded in offline mode (no API key). With a key, answers are written explanations instead of extracted snippets.</sub>
 
@@ -59,7 +57,7 @@ macOS / Linux:
 cp .env.example .env
 ```
 
-You can leave `.env` unchanged. CodeViva then runs in free offline mode.
+You can leave `.env` unchanged. CodeAnatomy then runs in free offline mode.
 
 ### 4. Start it
 
@@ -216,7 +214,7 @@ pnpm dev
 
 `make` isn't included with Windows; run the matching commands from the [`Makefile`](Makefile) instead. While the app is running, interactive API docs are at <http://localhost:8000/api/v1/docs>.
 
-To put CodeViva on a public server with HTTPS, follow [`docs/DEPLOY.md`](docs/DEPLOY.md).
+To put CodeAnatomy on a public server with HTTPS, follow [`docs/DEPLOY.md`](docs/DEPLOY.md).
 
 ## How it works
 
@@ -261,7 +259,7 @@ Contributions are welcome. Start with [`docs/CONTRIBUTING.md`](docs/CONTRIBUTING
 
 ## Academic integrity
 
-CodeViva is for understanding your own work. You are responsible for following your institution's rules.
+CodeAnatomy is for understanding your own work. You are responsible for following your institution's rules.
 
 ## License
 
