@@ -61,14 +61,14 @@ Type `yes` the first time. You're now on the server.
 ## 6. Put the code on the server
 **Option A — GitHub (recommended, makes updates easy).** Push the project to a GitHub repository from your laptop, then on the server:
 ```bash
-git clone https://github.com/adilryk/Codex.git codeanatomy
+git clone https://github.com/adilryk/CodeAnatomy.git codeanatomy
 cd codeanatomy
 ```
 For a **private** repo, GitHub will ask for a username and a *personal access token* (GitHub → Settings → Developer settings → Fine-grained tokens, read access to that repo) instead of your password.
 
 **Option B — copy directly from your laptop** (run in PowerShell on your laptop, not on the server):
 ```powershell
-scp -i "C:\path\to\codeanatomy.key" -r "C:\Users\sohail computer\Downloads\Codex-main\Codex-main" ubuntu@YOUR_SERVER_IP:~/codeanatomy
+scp -i "C:\path\to\codeanatomy.key" -r "C:\path\to\CodeAnatomy" ubuntu@YOUR_SERVER_IP:~/codeanatomy
 ```
 Then on the server: `cd ~/codeanatomy`.
 
