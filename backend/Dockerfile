@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.7
 # ---- build: dependencies + tree-sitter grammars ---------------------------------
-FROM python:3.12.8-slim-bookworm AS builder
+FROM python:3.12-slim-bookworm AS builder
 COPY --from=ghcr.io/astral-sh/uv:0.5.11 /uv /bin/uv
 ENV UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy UV_PYTHON_DOWNLOADS=never \
     XDG_CACHE_HOME=/opt/cache
@@ -12,10 +12,10 @@ COPY app ./app
 RUN .venv/bin/python -c "from app.parsing.treesitter import prefetch; prefetch()"
 
 # ---- runtime ---------------------------------------------------------------------
-FROM python:3.12.8-slim-bookworm
+FROM python:3.12-slim-bookworm
 ENV PATH="/app/.venv/bin:$PATH" PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 \
     XDG_CACHE_HOME=/opt/cache
-RUN apt-get update && apt-get install -y --no-install-recommends curl \
+RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends curl \
     && rm -rf /var/lib/apt/lists/* \
     && groupadd --system app && useradd --system --gid app --home /app app
 WORKDIR /app
